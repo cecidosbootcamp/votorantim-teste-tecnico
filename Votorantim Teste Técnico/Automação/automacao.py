@@ -113,9 +113,10 @@ def LePlanilhaProdutos():
 
 # Abre o navegador na página inicial
 driver.get(path)
-# Tenta Ler a planilha de clientes, se der certo continua cadastro, se não vai pra proxima
-# if LePlanilhaClientes():
-#     print('Cadastro de Clientes concluído')
+#Tenta Ler a planilha de clientes, se der certo continua cadastro, se não vai pra proxima
+if LePlanilhaClientes():
+    print('Cadastro de Clientes concluído')
+# Mesma coisa, com produtos
 if LePlanilhaProdutos():
     print('Cadastro de Produtos concluído')
 # if LePlanilhaVendas():
