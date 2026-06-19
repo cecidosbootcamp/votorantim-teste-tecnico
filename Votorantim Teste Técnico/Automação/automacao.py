@@ -103,7 +103,7 @@ def LePlanilhaProdutos():
         dbCadProd = pd.read_csv(os.path.join(sheetsPath,'Cadastro Produto.csv'))
         dbCadProd['Status'] = dbCadProd.apply(lambda x: CadastroProduto(x,driver),axis=1)
         print(dbCadProd)
-        dbCadProd.to_csv('Cadastro Cliente Resultado.csv',index=False)
+        dbCadProd.to_csv('Cadastro Produto Resultado.csv',index=False)
         return True
     except FileNotFoundError:
         print('Planilha de cadastro de cliente não localizada.')
